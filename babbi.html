@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #4f46e5, #6366f1);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            margin-top: 10px;
+            font-size: 1.2rem;
+        }
+        nav {
+            background-color: #111827;
+            padding: 10px 0;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h2 {
+            color: #4f46e5;
+            margin-bottom: 20px;
+        }
+        .about {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+        }
+        .about img {
+            width: 200px;
+            border-radius: 50%;
+        }
+        .skills, .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: #111827;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        footer a {
+            color: #93c5fd;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>BALA RAJAGOPAL</h1>
+    <p>Computer Science Engineering Student</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about">
+        <img src="profile.jpg" alt="Profile Photo">
+        <p>
+            Hello! I am <strong>Bala Rajagopal</strong>, a 2nd year Computer Science Engineering student at <strong>SR University</strong>.
+            I hold a Diploma in Computer Science Engineering with a <strong>CGPA of 8</strong>.
+            I am passionate about programming, web design, and building practical projects that solve real-world problems.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="card">Python Programming</div>
+        <div class="card">Web Design (HTML, CSS)</div>
+        <div class="card">Basic JavaScript</div>
+        <div class="card">DBMS / SQL</div>
+        <div class="card">Problem Solving</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Student Management System</h3>
+            <p>A Python-based project to manage student records including add, update, delete, and search operations.</p>
+        </div>
+        <div class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive portfolio website created using HTML and CSS to showcase skills and projects.</p>
+        </div>
+        <div class="card">
+            <h3>Online Quiz Application</h3>
+            <p>A simple web-based quiz application with multiple-choice questions using HTML, CSS, and JavaScript.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact & Achievements</h2>
+    <p><strong>Achievement:</strong> Secured <strong>4100 Rank</strong> in competitive examination.</p>
+    <p><strong>Email:</strong> <a href="mailto:balarajagopal@gmail.com">balarajagopal@gmail.com</a></p>
+    <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/bala-rajagopal" target="_blank">linkedin.com/in/bala-rajagopal</a></p>
+    <p><strong>GitHub:</strong> <a href="https://github.com/your-username" target="_blank">github.com/your-username</a></p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Your Name. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
